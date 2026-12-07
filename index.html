@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name</title>
+  <meta name="description" content="Your Name — Position, Department, University">
+  <style>
+    :root {
+      --text: #1f2328;
+      --muted: #5f6670;
+      --accent: #1a5fb4;
+      --bg: #ffffff;
+      --line: #e4e6ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #e6e8eb;
+        --muted: #9aa1aa;
+        --accent: #79a8f0;
+        --bg: #16181c;
+        --line: #2c3036;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 Georgia, "Times New Roman", serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+    header img {
+      width: 150px; height: 150px; object-fit: cover;
+      border-radius: 50%; border: 1px solid var(--line);
+    }
+    h1 { margin: 0 0 4px; font-size: 2rem; font-weight: normal; }
+    .affil { margin: 0; color: var(--muted); }
+    .links { margin-top: 10px; font-family: system-ui, sans-serif; font-size: 0.95rem; }
+    .links a { margin-right: 16px; }
+
+    nav {
+      margin: 36px 0 8px; padding: 10px 0;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      font-family: system-ui, sans-serif; font-size: 0.95rem;
+    }
+    nav a { margin-right: 20px; }
+
+    h2 { margin: 40px 0 12px; font-size: 1.35rem; font-weight: normal; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 10px; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; font-family: system-ui, sans-serif; }
+
+    @media (max-width: 520px) {
+      main { padding-top: 32px; }
+      header { flex-direction: column; text-align: center; }
+      .links a { margin: 0 8px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <!-- Положите фото в репозиторий под именем photo.jpg. Если фото нет — блок просто скроется. -->
+    <img src="photo.jpg" alt="Your Name" onerror="this.remove()">
+    <div>
+      <h1>Your Name</h1>
+      <p class="affil">Assistant Professor, Department of Something<br>University Name</p>
+      <div class="links">
+        <a href="mailto:you@university.edu">Email</a>
+        <a href="cv.pdf">CV</a>
+        <a href="https://scholar.google.com/">Google Scholar</a>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#teaching">Teaching</a>
+    <a href="cv.pdf">CV</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      A short paragraph about yourself: what you work on, your main interests,
+      and where you did your PhD. Two or three sentences is plenty.
+    </p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <ul>
+      <li>
+        <a href="#">Title of Paper One</a><br>
+        <span class="meta">with Coauthor Name · <em>Journal Name</em>, 2026</span>
+      </li>
+      <li>
+        <a href="#">Title of Paper Two</a><br>
+        <span class="meta">Working paper, 2025</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <ul>
+      <li>
+        Course Title (Undergraduate)<br>
+        <span class="meta">University Name · Fall 2026</span>
+      </li>
+      <li>
+        Course Title (Graduate)<br>
+        <span class="meta">University Name · Spring 2026</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="cv">
+    <h2>CV</h2>
+    <p>My full CV is available <a href="cv.pdf">here (PDF)</a>.</p>
+  </section>
+
+  <footer>Last updated: December 2026</footer>
+
+</main>
+</body>
+</html>
